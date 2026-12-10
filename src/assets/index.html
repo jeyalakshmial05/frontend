@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LAPTOP STOCK MANAGEMENT SYSTEM</title>
+        link rel="stylesheet" href="style.css"
+    </head>
+    <body>
+       <h1>LAPTOP STOCK MANAGEMENT SYSTEM</h1>
+       <Form id="laptopform">
+         <input type="name"
+         id="name"
+         placeholder="Enter the laptop name" required>
+          
+        <input type="text"
+        id="model"
+        placeholder="Enter the model" required>
+
+        <input type="number"
+        id="stock"
+        placeholder="Enter the available stock" required>
+
+        <input type="number"
+        id="price"
+        placeholder="Enter the price" required>
+
+        <input type="date"
+        id="date"
+        placeholder="Enter the laptop picking date" required>
+
+        <button type="submit">submit</button>
+    </Form>
+    <h2>SALES AND STOCKS TABLE</h2>
+    <table id="Laptoptable">
+        <thead>
+          <tr>
+             <td>id</td>
+             <td>name</td>
+             <td>model</td>
+             <td>stock</td>
+             <td>price</td>
+             <td>date</td>
+          </tr>
+        </thead>
+        <tbody id="Laptopbody"></tbody>
+    </table>
+       <script src="script.js"></script>
+    </body>
+</html>
